@@ -1,0 +1,9 @@
+kind: pipeline
+type: docker
+name: default
+
+steps:
+  - name: build-and-test
+    image: gradle:8.10-jdk21
+    commands:
+      - gradle build
